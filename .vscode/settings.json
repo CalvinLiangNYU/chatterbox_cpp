@@ -1,0 +1,37 @@
+{
+    "[cpp]": {
+        "editor.wordBasedSuggestions": "off",
+        "editor.suggest.insertMode": "insert",
+        "editor.semanticHighlighting.enabled": true,
+        "editor.tabSize": 2
+    },
+    "[cmake]": {
+        "editor.tabSize": 2
+    },
+    "C_Cpp.default.configurationProvider": "ms-vscode.cmake-tools",
+    "cmake.configureOnOpen": true,
+    "editor.detectIndentation": false,
+    "editor.renderWhitespace": "all",
+    "files.associations": {
+        "*.h": "c",
+        "bit": "cpp",
+        "cstddef": "cpp",
+        "*.tcc": "cpp",
+        "bitset": "cpp",
+        "iterator": "cpp",
+        "numeric": "cpp",
+        "ostream": "cpp",
+        "array": "cpp",
+        "algorithm": "cpp",
+        "memory": "cpp",
+        "random": "cpp",
+        "iosfwd": "cpp",
+        "iostream": "cpp",
+        "istream": "cpp",
+        "streambuf": "cpp",
+        "__config": "cpp",
+        "locale": "cpp",
+        "fstream": "cpp"
+    },
+    "cmake.sourceDirectory": "/home/calvi/cpp/personal/chatterbox",
+}

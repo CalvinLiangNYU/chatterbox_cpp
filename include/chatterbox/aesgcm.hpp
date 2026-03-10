@@ -1,8 +1,8 @@
 #pragma once
-#include <cstdint>
-#include <vector>
-#include <string>
 #include <array>
+#include <cstdint>
+#include <string>
+#include <vector>
 
 namespace chatterbox {
 
@@ -35,10 +35,9 @@ struct SymmetricKey {
       std::vector<uint8_t> const& iv) const;
 
   // Expects ciphertext||tag
-  std::string AuthenticatedDecrypt(
-      std::vector<uint8_t> const& ciphertextAndTag,
-      std::vector<uint8_t> const& additionalData,
-      std::vector<uint8_t> const& iv) const;
+  std::string AuthenticatedDecrypt(std::vector<uint8_t> const& ciphertextAndTag,
+                                   std::vector<uint8_t> const& additionalData,
+                                   std::vector<uint8_t> const& iv) const;
 };
 
 } // namespace chatterbox

@@ -1,8 +1,8 @@
 #pragma once
-#include <cstdint>
-#include <vector>
 #include <array>
+#include <cstdint>
 #include <string>
+#include <vector>
 
 #include "chatterbox/aesgcm.hpp"
 
@@ -38,7 +38,8 @@ struct KeyPair {
   std::array<uint8_t, FINGERPRINT_LENGTH> Fingerprint() const;
 };
 
-SymmetricKey DHCombine(PublicKey const& publicKey, PrivateKey const& privateKey);
+SymmetricKey DHCombine(PublicKey const& publicKey,
+                       PrivateKey const& privateKey);
 
 struct PublicKeyLess {
   bool operator()(PublicKey const& a, PublicKey const& b) const;

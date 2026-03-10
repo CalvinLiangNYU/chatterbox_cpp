@@ -1,0 +1,19 @@
+---
+# Personal .clang-format file for Calvin Liang
+# Recommend clang-format version 11.0.1
+BasedOnStyle: Chromium
+---
+Language:        Cpp
+
+AlignConsecutiveAssignments: true
+AlignConsecutiveBitFields: true
+AllowShortBlocksOnASingleLine: Empty
+# AllowShortIfStatementsOnASingleLine: WithoutElse
+AllowShortIfStatementsOnASingleLine: Never
+AlwaysBreakTemplateDeclarations: MultiLine
+BreakBeforeBinaryOperators: All
+BreakBeforeBraces: WebKit
+IndentCaseLabels: false
+SpaceInEmptyBlock: true
+SpacesBeforeTrailingComments: 1
+...

@@ -1,8 +1,19 @@
-#include "chatterbox/bytes.hpp"
 #include "chatterbox/chatter.hpp"
 
+#include <array>
+#include <cstddef>
+#include <cstdint>
 #include <stdexcept>
+#include <map>
+#include <memory>
 #include <utility>
+#include <string>
+#include <unordered_map>
+#include <vector>
+
+#include "chatterbox/bytes.hpp"
+#include "chatterbox/aesgcm.hpp"
+#include "chatterbox/ecdh.hpp"
 
 namespace chatterbox {
 

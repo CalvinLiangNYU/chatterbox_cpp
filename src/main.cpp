@@ -1,7 +1,13 @@
+#include <cstdint>
 #include <iostream>
+#include <memory>
+#include <utility>
+#include <string>
 
 #include "chatterbox/bytes.hpp"
+#include "chatterbox/aesgcm.hpp"
 #include "chatterbox/chatter.hpp"
+#include "chatterbox/ecdh.hpp"
 
 using namespace chatterbox;
 

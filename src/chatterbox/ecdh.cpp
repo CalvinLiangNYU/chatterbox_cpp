@@ -14,8 +14,8 @@
 #include <openssl/obj_mac.h>
 #include <openssl/sha.h>
 
-#include "chatterbox/bytes.hpp"
 #include "chatterbox/aesgcm.hpp"
+#include "chatterbox/bytes.hpp"
 
 namespace chatterbox {
 

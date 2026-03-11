@@ -9,8 +9,8 @@
 
 namespace chatterbox {
 
-constexpr size_t PRIVATE_KEY_LENGTH = 32;
-constexpr size_t FINGERPRINT_LENGTH = 16;
+inline constexpr size_t PRIVATE_KEY_LENGTH = 32;
+inline constexpr size_t FINGERPRINT_LENGTH = 16;
 
 struct PublicKey {
   // Uncompressed EC point (0x04 || X || Y) for P-256: 65 bytes.

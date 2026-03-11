@@ -7,10 +7,10 @@
 
 namespace chatterbox {
 
-constexpr size_t SYMMETRIC_KEY_LENGTH = 32; // 256-bit keys
-constexpr size_t IV_LENGTH            = 12; // 96-bit GCM nonce
-constexpr size_t HASH_OUTPUT_LENGTH   = 32; // SHA-256
-constexpr size_t GCM_TAG_LENGTH       = 16;
+inline constexpr size_t SYMMETRIC_KEY_LENGTH = 32; // 256-bit keys
+inline constexpr size_t IV_LENGTH            = 12; // 96-bit GCM nonce
+inline constexpr size_t HASH_OUTPUT_LENGTH   = 32; // SHA-256
+inline constexpr size_t GCM_TAG_LENGTH       = 16;
 
 void SetFixedRandomness(bool enabled);
 bool FixedRandomnessEnabled();

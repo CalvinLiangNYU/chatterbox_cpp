@@ -12,10 +12,10 @@
 namespace chatterbox {
 
 // Labels (match Go)
-static constexpr uint8_t HANDSHAKE_CHECK_LABEL = 0x11;
-static constexpr uint8_t ROOT_LABEL            = 0x22;
-static constexpr uint8_t CHAIN_LABEL           = 0x33;
-static constexpr uint8_t KEY_LABEL             = 0x44;
+constexpr uint8_t HANDSHAKE_CHECK_LABEL = 0x11;
+constexpr uint8_t ROOT_LABEL            = 0x22;
+constexpr uint8_t CHAIN_LABEL           = 0x33;
+constexpr uint8_t KEY_LABEL             = 0x44;
 
 struct Message {
   // Unencrypted but authenticated fields
